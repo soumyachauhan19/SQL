@@ -1,1 +1,9 @@
+--Problem: city list starting with vowels
 
+-- I learned 
+-- Regular expression: it is a sequence of characters that defines a search pattern
+-- Wildcard
+
+
+select distinct(city) from station
+where city not REGEXP'^[AEIOUaeiou]';
