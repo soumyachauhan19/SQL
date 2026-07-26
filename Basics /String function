@@ -1,0 +1,9 @@
+Problem: Select student name whose marks greater than 75 and Order output by the last three characters of each name.
+         if similar then order by the asc id.
+
+-- Learnt how to use RIGHT string function
+
+SELECT name
+FROM students
+WHERE marks > 75
+ORDER BY RIGHT(name, 3), id;
