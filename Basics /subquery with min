@@ -1,0 +1,10 @@
+-Problem :   Query LONG_W where the smallest LONG_N  grater than 38.7780
+
+-learned: to find the min value through aggregate funtion in subquery and use it in the main query
+
+SELECT round(LONG_W,4) from station
+where LAT_N=(
+    select min(LAT_N)
+    from station
+    where LAT_N>38.7780
+);
