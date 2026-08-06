@@ -1,0 +1,13 @@
+- Problem : find the manhattan distance between P1(a,b) and P2(c,d), where a and c are min and max of LAT_N 
+           and b and d are min and max of LANG_W.
+
+- Learned to use aggregate function with the mathematical funtion to calculate distance
+- MANHATTAN DISTANCE =|x1-x2|+|y1-y2|
+- In SQL absolute function is written as 'abs'
+
+SELECT round
+(
+   ( abs(min(LAT_N)-max(LAT_N)) +
+    abs(min(LONG_W)-max(LONG_W))
+),4) 
+FROM station;
