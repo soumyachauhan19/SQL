@@ -1,0 +1,27 @@
+- Problem: identify the given A,B,C can form which triangle
+
+- Learned:
+- Triangle inequality theorem: the sum of any two sides osf a triangle must be greater than the third
+                               side. Even if one of the three condition is false, the three sides cannot 
+                               form a triangle.
+- CASE : is a conditional expression, works as if-else in SQL
+
+SELECT
+CASE
+    WHEN A + B <= C
+      OR A + C <= B
+      OR B + C <= A
+    THEN 'Not A Triangle'
+
+    WHEN A = B
+     AND B = C
+    THEN 'Equilateral'
+
+    WHEN A = B
+      OR B = C
+      OR C = A
+    THEN 'Isosceles'
+
+    ELSE 'Scalene'
+END
+FROM TRIANGLES;
